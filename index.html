@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>My Portfolio</title>
 <link rel="stylesheet" href="style.css">
+
 </head>
 <body>
 <header>
@@ -13,8 +14,13 @@
 <p id="greeting"></p>
 </header>
 <!-- Main portfolio content -->
+ <nav class="section-nav">
+    <button type="button" data-section="about">About me</button>
+    <button type="button" data-section="projects">Projects</button>
+    <button type="button" data-section="contact">Contact</button>
+</nav>
 <main>
-<section id="about">
+<section id="about" class="portfolio-section">
 <h2>About Me</h2>
 <p>
 Hi everyone! I’m Rola Alshahrani, a Computer Science student passionate about technology
@@ -24,8 +30,13 @@ I hope to inspire others through creativity, continuous learning, and the things
 </p>
 <p>Learning, creating, and growing through technology.</p>
 </section>
-<section id="projects">
+<section id="projects" class="portfolio-section">
 <h2>Projects</h2>
+<div class="search-box">
+<input type="text" id="searchInput" placeholder="Search projects...">
+<button type="button" id="searchButton">Search</button>
+</div>
+<p id="noResults" hidden>No projects found. Try another search.</p>
 <div class="project">
 <h3>Daleel KFUPM</h3>
 <p>
@@ -44,17 +55,22 @@ file structure, calculating storage usage, and searching file contents.
 <img src="assets/images/FileSystem.jpg" alt="File System Simulation project">
 </div>
 </section>
-<section id="contact">
+<section id="contact" class="portfolio-section">
 <h2>Contact</h2>
 <p>Have a question or want to get in touch? Fill out the form below.</p>
-<form>
+
+<form id ="contactForm" novalidate>
 <label for="name">Name:</label>
-<input type="text" id="name" name="name">
+<input type="text" id="name" name="name" required>
+
 <label for="email">Email:</label>
-<input type="email" id="email" name="email">
+<input type="email" id="email" name="email" required>
+
 <label for="message">Message:</label>
-<textarea id="message" name="message"></textarea>
+<textarea id="message" name="message" required></textarea>
+
 <button type="submit">Send</button>
+<p id="formFeedback" role="status" aria-live="polite"></p>
 </form>
 </section>
 </main>

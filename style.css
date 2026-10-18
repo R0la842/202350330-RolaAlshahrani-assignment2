@@ -1,82 +1,200 @@
 /* Global box-sizing reset */
 * {
-box-sizing: border-box;
+    box-sizing: border-box;
 }
+
 body {
-font-family: Arial, sans-serif;
-margin: 0;
-padding: 20px;
-line-height: 1.6;
-background-color: #f5f7fb;
-color: #222;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    line-height: 1.6;
+    background-color: #f5f7fb;
+    color: #222;
 }
-main {
-max-width: 1100px;
-margin: auto;
+
+header {
+    margin-bottom: 20px;
 }
+
 h1 {
-color: #4a4e69;
+    color: #4a4e69;
 }
+
 h2 {
-color: #3d405b;
+    color: #3d405b;
 }
-/* Project section layout */
-#projects {
-display: grid;
-grid-template-columns: repeat(2, 1fr);
-gap: 25px;
+
+main {
+    max-width: 1100px;
+    margin: auto;
 }
+
+/* Section switching */
+main > .portfolio-section {
+    display: none;
+}
+
+main > #about.active,
+main > #contact.active {
+    display: block;
+}
+
+main > #projects.active {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+    align-items: start;
+}
+
+/* Projects heading */
 #projects h2 {
-grid-column: 1 / -1;
+    grid-column: 1 / -1;
 }
-#projects div {
-background-color: white;
-border: 1px solid #d9dce3;
-border-radius: 10px;
-padding: 20px;
+
+/* Project cards */
+#projects .project {
+    background-color: white;
+    border: 1px solid #d9dce3;
+    border-radius: 10px;
+    padding: 20px;
 }
+
 #projects img {
-width: 200px;
-max-width: 100%;
-height: 120px;
+    width: 200px;
+    max-width: 100%;
+    height: 120px;
 }
+
+/* Project search */
+.search-box {
+    grid-column: 1 / -1;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    margin-bottom: 0;
+}
+
+#searchInput {
+    width: 100%;
+    max-width: none;
+    min-width: 0;
+    flex: 1;
+}
+
+#searchButton {
+    flex-shrink: 0;
+}
+#searchButton:hover {
+    background-color: #8e7dbe;
+    transform: translateY(-3px);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.15);
+}
+
+#noResults {
+    grid-column: 1 / -1;
+    color: #777;
+    font-size: 14px;
+}
+
+/* Navigation buttons */
+.section-nav {
+    display: flex;
+    justify-content: flex-start;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin: 20px 0;
+}
+
+.section-nav button {
+    padding: 8px 14px;
+    background-color: #4a4e69;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.section-nav button:hover {
+    background-color: #8e7dbe;
+    transform: translateY(-3px);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.15);
+}
+
+/* Form */
 form {
-display: flex;
-flex-direction: column;
-gap: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
 }
+
 input,
 textarea {
-padding: 8px;
-border: 1px solid #bbb;
-border-radius: 5px;
+    padding: 8px;
+    border: 1px solid #bbb;
+    border-radius: 5px;
 }
+
 button {
-padding: 8px;
-background-color: #4a4e69;
-color: white;
-border: none;
-border-radius: 5px;
-cursor: pointer;
+    padding: 8px;
+    background-color: #4a4e69;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #3d405b;
+}
+
+/* Footer */
+footer {
+    margin-top: 25px;
+}
+
+/* Responsive layout */
+@media (max-width: 768px) {
+    main > #projects.active {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 480px) {
+    body {
+        padding: 10px;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    h2 {
+        font-size: 22px;
+    }
+
+    .section-nav {
+        gap: 6px;
+    }
+}
+form button[type="submit"] {
+
+    transition: background-color 0.3s ease, transform 0.3s ease;
+    box-shadow: 0.3s ease;
 
 }
-button:hover {
-background-color: #3d405b;
+form button[type="submit"]:hover {
+    background-color: #8e7dbe;
+    transform: translateY(-3px);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.15);
 }
-/* Responsive layout for smaller screens */
-@media (max-width: 768px) {
-#projects {
-grid-template-columns: 1fr;
+/* Project cards hover effect */
+#projects .project {
+transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
-}
-@media (max-width: 480px) {
-body {
-padding: 10px;
-}
-h1 {
-font-size: 28px;
-}
-h2 {
-font-size: 22px;
-}
+
+#projects .project:hover {
+transform: translateY(-5px);
+box-shadow: 0 6px 15px rgba(0, 0, 0, 0.12);
 }
