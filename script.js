@@ -1,4 +1,4 @@
- // Display a greeting based on the time of day
+// Display a greeting based on the time of day
 const hour = new Date().getHours();
 const greeting = document.getElementById("greeting");
 
@@ -72,22 +72,22 @@ contactForm.addEventListener("submit", function (event) {
     const email = document.getElementById("email").value.trim();
     const message = document.getElementById("message").value.trim();
     const missingFields = [];
-    if (!name ) {
+    if (!name) {
         missingFields.push("Name");
     }
     if (!email) {
         missingFields.push("Email");
-    } 
+    }
     else if (!/^\S+@\S+\.\S+$/.test(email)) {
         formFeedback.textContent = "Please enter a valid email address.";
         formFeedback.style.color = "red";
         return;
-        }
-    
-    
+    }
+
+
     if (!message) {
         missingFields.push("Message");
-    }   
+    }
     if (missingFields.length > 0) {
         formFeedback.textContent = "Please fill in the following required fields: " + missingFields.join(", ") + ".";
         formFeedback.style.color = "red";

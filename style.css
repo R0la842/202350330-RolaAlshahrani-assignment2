@@ -30,16 +30,16 @@ main {
 }
 
 /* Section switching */
-main > .portfolio-section {
+main>.portfolio-section {
     display: none;
 }
 
-main > #about.active,
-main > #contact.active {
+main>#about.active,
+main>#contact.active {
     display: block;
 }
 
-main > #projects.active {
+main>#projects.active {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 25px;
@@ -85,6 +85,7 @@ main > #projects.active {
 #searchButton {
     flex-shrink: 0;
 }
+
 #searchButton:hover {
     background-color: #8e7dbe;
     transform: translateY(-3px);
@@ -156,7 +157,7 @@ footer {
 
 /* Responsive layout */
 @media (max-width: 768px) {
-    main > #projects.active {
+    main>#projects.active {
         grid-template-columns: 1fr;
     }
 }
@@ -178,23 +179,26 @@ footer {
         gap: 6px;
     }
 }
+
 form button[type="submit"] {
 
     transition: background-color 0.3s ease, transform 0.3s ease;
     box-shadow: 0.3s ease;
 
 }
+
 form button[type="submit"]:hover {
     background-color: #8e7dbe;
     transform: translateY(-3px);
     box-shadow: 0 4px 6px rgba(0, 0, 0, 0.15);
 }
+
 /* Project cards hover effect */
 #projects .project {
-transition: transform 0.3s ease, box-shadow 0.3s ease;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
 #projects .project:hover {
-transform: translateY(-5px);
-box-shadow: 0 6px 15px rgba(0, 0, 0, 0.12);
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.12);
 }

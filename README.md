@@ -2,7 +2,7 @@
 
 ## Table of Contents
 
-1. [Project Description](#1-project-description)
+1. [Project Description](#1-My Interactive Portfolio)
 2. [Features](#2-features)
 3. [Technologies Used](#3-technologies-used)
 4. [Prerequisites](#4-prerequisites)
@@ -12,12 +12,12 @@
 8. [Technical Documentation](#8-technical-documentation)
 9. [AI Usage](#9-ai-usage)
 
-## 1. Project Description
+## 1. My Interactive Portfolio
 
-This project is a personal portfolio website developed as an extension
-of Assignment 1. It introduces me as a Computer Science student and
-showcases my academic projects while providing interactive features
-to improve usability and user experience.
+This is an interactive portfolio website developed to showcase my
+background as a Computer Science student and highlight my academic
+work through interactive features that improve usability and user
+experience.
 
 ## 2. Features
 
