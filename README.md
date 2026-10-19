@@ -33,13 +33,13 @@ experience.
   missing and a confirmation message after successful form validation.
 - **Interactive Greeting:** Displays a greeting based on the time of day.
 - **Hover Effects and Transitions:** Provides visual feedback when
-  users interact with buttons and other styled elements.
+  users interact with buttons, project cards.
 - **Responsive Layout:** Uses CSS to support different screen sizes.
 
 ## 3. Technologies Used
 
 - **HTML5:** Defines the structure and content of the website.
-- **CSS3:** Controls layout, styling, responsive design, hover effects,
+- **CSS:** Controls layout, styling, responsive design, hover effects,
   and transitions.
 - **JavaScript:** Implements section navigation, project search,
   greeting messages, form validation, and user feedback.
@@ -72,10 +72,11 @@ experience.
 2. Open the project folder in Visual Studio Code.
 3. Make sure `index.html`, `style.css`, `script.js`, and the
    `assets` and `docs` folders are in their correct locations.
-4. Open `index.html` directly in a web browser, or use the Live Server
-   extension in Visual Studio Code.
-5. Test the navigation buttons, project search, contact form,
-   and hover effects.
+4. Open `index.html` directly in a web browser, or right-click it in Visual Studio Code
+and select open with Live Server if the extension is installed.
+5. Test the navigation buttons, project search, contact form, and hover effects.
+
+No additional packages or installations are required because the website uses HTML, CSS, and JavaScript.
 
 ## 7. Testing and Error Handling
 
