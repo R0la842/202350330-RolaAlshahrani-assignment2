@@ -2,15 +2,15 @@
 
 ## Table of Contents
 
-1. [Project Description](#project-description)
-2. [Features](#features)
-3. [Technologies Used](#technologies-used)
-4. [Prerequisites](#prerequisites)
-5. [Project Structure](#project-structure)
-6. [How to Run Locally](#how-to-run-locally)
-7. [Testing and Error Handling](#testing-and-error-handling)
-8. [Technical Documentation](#technical-documentation)
-9. [AI Usage](#ai-usage)
+1. [Project Description](#1-project-description)
+2. [Features](#2-features)
+3. [Technologies Used](#3-technologies-used)
+4. [Prerequisites](#4-prerequisites)
+5. [Project Structure](#5-project-structure)
+6. [How to Run Locally](#6-how-to-run-locally)
+7. [Testing and Error Handling](#7-testing-and-error-handling)
+8. [Technical Documentation](#8-technical-documentation)
+9. [AI Usage](#9-ai-usage)
 
 ## 1. Project Description
 
